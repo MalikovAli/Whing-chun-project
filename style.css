@@ -1,0 +1,699 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Raleway", sans-serif;
+    overflow-x: hidden;
+}
+
+@font-face {
+  font-family: 'MyFont1';
+  src: url('./TrajanPro-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'MyFont2';
+    src: url('./Trajan-Pro-3-Bold.otf') format('truetype');
+}
+
+.whing-chun-video-box1{
+    position: relative;
+    height: 147vh;
+    margin-bottom: 35px;
+}
+
+.whing-chun-video-box1::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(255,255,255,0) 0%,
+    rgba(255,255,255,0.2) 40%,
+    rgba(255,255,255,0.6) 60%,
+    rgba(255,255,255,0.9) 80%,
+    #fff 100%
+  );
+  z-index: 0;
+  pointer-events: none;
+}
+
+
+
+.wing-chun-azerbaijan-image1-box {
+    position: relative;
+}
+
+.wing-chun-azerbaijan-image-box1::before {
+    content: "";
+    position: absolute;
+    top: -31px;
+    left: -14px;
+    background-image: url("./image/ChatGPT Image Feb 1, 2026, 03_37_54 PM (1).png");
+    width: 233px;
+    height: 233px;
+    background-size: 208px 60%;
+    background-repeat: no-repeat;
+}
+
+.wing-chun-azerbaijan-image-box1::after {
+    content: "";
+    position: absolute;
+    top: 201px;
+    left: 500px;
+    background-image: url("./image/meditation image1.png");
+    width: 348px;
+    height: 233px;
+    background-size: 349px 19%;
+    background-repeat: no-repeat;
+}
+
+.whing-chun-home-images::before {
+    content: "";
+    position: absolute;
+    top: 72px;
+    left: 44%;
+    background-image: url("./image/the way to_upscayl_4x_ultrasharp1.png");
+    width: 166px;
+    height: 166px;
+    background-repeat: no-repeat;
+    background-size: 167px 14%;
+}
+
+.wing-chun-azerbaijan-image-box2::before {
+    content: "";
+    position: absolute;
+    top: 9px;
+    left: -107px;
+    background-image: url("./image/ChatGPT\ Image\ Feb\ 1\,\ 2026\,\ 03_37_54\ PM\ \(2\).png");
+    width: 233px;
+    height: 233px;
+    background-size: 35px 16%;
+    background-repeat: no-repeat;
+    opacity: 0;
+}
+
+.wing-chun-azerbaijan-image-box2{
+    position: relative;
+}
+
+.whing-chun-home-images::after {
+    content: "";
+    position: absolute;
+    top: 12.4%;
+    left: 30.5%;
+    background-image: url("./image/whing-chun-logo-image_upscayl_4x_ultrasharp1.png");
+    width: 520px;
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: 514px 13%;
+}
+
+.whing-chun-home-video1 {
+    width: 1351px;
+    height: 892px;
+    object-fit: cover;
+}
+
+.whing-chun-home-video1{
+    position: static;
+    z-index: -1;;
+}
+
+.whing-chun-video-box2 {
+    position: relative;
+    width: 513px;
+    height: 288.562px;
+    overflow: hidden;
+    margin: -482px 423px;
+    transform: translateY(-131px);
+}
+
+/* COVER */
+.whing-chun-video-image {
+    position: absolute;
+    inset: 0;
+    background-image: url("./image/Trailer-Thumbnail-1.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    cursor: pointer;
+}
+
+.play {
+    font-size: 100px;
+    color: rgb(230, 215, 211);
+    opacity: 0.9;
+}
+
+.youtube-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.whing-chun-video-box2.is-playing .whing-chun-video-image {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.whing-chun-video-box2.is-playing .youtube-video {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.other-course, .login{
+    font-size: 19px;
+}
+
+.other-course > a, .login > a {
+    text-decoration: none;
+    color: #F0D3B8;
+}
+
+.content-line {
+    width: 2px;
+    height: 22px;
+    background-color: #F0D3B8;
+    position: static;
+    z-index: 1;
+}
+
+.flags{
+    display: flex;
+    gap: 30px;
+    margin-top: 12px;
+    position: absolute;
+    left: 92%;
+}
+
+.azerbaijan-flag, .russia-flag, .america-flag {
+    position: relative;
+    display: flex;
+}
+
+
+.azerbaijan-flag::before {
+    background-image: url("./image/8-photoaidcom-cropped.png");
+}
+
+.russia-flag::before {
+    background-image: url("./image/7-photoaidcom-cropped.png");
+}
+
+.america-flag::before {
+    background-image: url("./image/6-photoaidcom-cropped.png");
+}
+
+.azerbaijan-flag::before, .russia-flag::before, .america-flag::before {
+    content: "";
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-position: center;
+    background-size: cover;
+}
+
+.home-heading{
+    display: flex;
+    justify-content: space-between;
+    width: 73.2%;
+}
+
+.login-box1{
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+    gap: 11px;
+    position: absolute;
+    /* left: 65rem; */
+}
+
+
+.line{
+    width: 2px;
+    height: 18px;
+    background-color: #F0D3B8;
+}
+
+.home-content-box{
+    width: 442px;
+    transform: translate(459px, 369px);
+    text-align: center;
+}
+
+.home-heading-content > strong, .home-content{
+    font-size: 19px;
+    font-weight: 300;
+    line-height: 28.5px;
+    color:  black;
+}
+
+.home-heading-content > strong{
+    font-weight: 700;
+}
+
+.home-button-box{
+    margin: 0px auto 20px;
+}
+
+.home-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 480px;
+    height: 73px;
+    border-radius: 6px;
+    background-color: rgb(229,202,58);
+}
+
+.home-content{
+    margin-bottom: 30px;
+}
+
+
+.home-button > a{
+    text-decoration: none;
+    color: rgb(0,0,0);
+    font-size: 23px;
+    font-weight: 900;
+}
+
+.reviews-google-image-box{
+    position: relative;
+    transform: translate(19px, 25px);
+    margin-bottom: 44px;
+}
+
+.reviews-google-image{
+    width: 401px;
+}
+
+.online-program-content-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.online-program-content1{
+    font-size: 17px;
+    color: rgb(0,0,0);
+    line-height: 17px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    font-family: "Trajan Pro 3 Regular";
+}
+
+.online-program-content2{
+    font-size: 10.8px;
+    width: 291px;
+    color: rgba(0,0,0,0.65);
+    line-height: 10.5px;
+    font-family: "Trajan Pro 3 Regular";
+}
+
+.whing-chun-card-boxes{
+    display: flex;
+    justify-content: center;
+    gap: 36px;
+    background-color: #FFFFFF;
+    width: 1351px;
+    height: 300px;
+}
+
+.whing-chun-card1, .whing-chun-card2, .whing-chun-card3{
+    position: relative;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.whing-chun-card-image{
+    width: 317.984px;
+    height: 220px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.whing-chun-card-content1{
+    font-size: 15px;
+    color: rgba(0,0,0,0.88);
+    line-height: 22.5px;
+    text-transform: uppercase;
+    font-family: "MyFont1";
+    transform: translate( -8px, -78px);
+}
+
+.whing-chun-card-content2{
+    font-family: "MyFont2";
+    position: relative;
+    top: -76px;
+    font-size: 22px;
+}
+
+@media screen and (min-width : 360px) and (max-width : 423px) {
+  .whing-chun-video-box1::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(
+      to bottom,
+      rgba(255,255,255,0) 0%,
+      rgba(255,255,255,0.5) 55%,
+      #fff 80%,
+      #fff 100%
+    );
+  }
+    .wing-chun-azerbaijan-image-box1::before{
+        display: none;
+    }
+    .wing-chun-azerbaijan-image-box2::before{
+        opacity: 1;
+        left: -41px;
+    }
+    .home-heading{
+        width: 21.3%;
+    }
+    .other-course, .login{
+        font-size: 17px;
+    }
+    .flags{
+        left: 75%;
+    }
+    .whing-chun-video-box1{
+        width: 423px;
+        height: 79.4vh;
+    }
+    .whing-chun-home-video1{
+        width: 423px;
+        height: 79.4vh;
+        object-fit: none;
+        object-position: 50% 0%;
+    }
+    .whing-chun-home-images::after{
+        width: 370.797px;
+        background-size: 369px 10%;
+        top: 17%;
+        left: 4.8%;
+    }
+    .whing-chun-home-images::before{
+        top: 86px;
+        left: 28.9%;
+    }
+
+    .whing-chun-video-image{
+        width: 379.797px;
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+    .whing-chun-video-box2{
+        width: 379.797px;
+        margin: 0;
+        transform: translate(16px, -30.9rem);
+    }
+    .wing-chun-azerbaijan-image-box1::after{
+        width: 304.875px;
+        background-size: 305px 17%;
+        top: 194px;
+        left: 53.7px;
+    }
+
+    .home-content-box{
+        width: 357px;
+        transform: translate(20px, -32.4rem);
+    }
+    .home-button{
+        width: 370.797px;
+        transform: translateY(-7px, -8px);
+    }
+
+    .home-heading-content{
+        transform: translate(-6px);
+        width: 357px;
+        display: inline-block;
+    }
+
+    .home-heading-content > strong{
+        position: relative;
+        display: inline-block;
+        left: 13.8px;
+        font-size: 18px;
+    }
+    .home-content{
+        width: 357px;
+        text-align: start;
+        font-size: 18px;
+        transform: translateX(31px);
+    }
+
+    .home-button-box{
+        width: 375px;
+    }
+    .reviews-google-image-box{
+        width: 370.797px;
+        text-align: center;
+        transform: translate(-98px, 29px);
+        margin-bottom: 72px;
+    }
+    .reviews-google-image{
+        width: 370.797px;
+        transform: translate(99px, -8px);
+    }
+
+    .online-program-content-box{
+        width: 357px;
+    }
+
+    .online-program-content1{
+        transform: translate(1px,-6px);
+    }
+
+    .online-program-content2{
+        transform: translate(2px, 0px);
+    }
+
+    .whing-chun-card-boxes{
+        flex-direction: column;
+        transform: translate(-1px, 32.1rem);
+        width: 417px;
+        gap: 0px;
+        height: 0px;
+    }
+
+    .whing-chun-card1, .whing-chun-card2{
+        margin-bottom: -12px;
+    }
+
+    .whing-chun-card-image{
+        width: 370.797px;
+        height: 241px;
+    } 
+    
+    .whing-chun-card-content1{
+        transform: translate( -1px, -103px);
+    }
+    
+    .whing-chun-card-content2{
+        top: -101px;
+    }
+}
+
+.whing-chun-biography-boxes{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 48px;
+}
+
+.whing-chun-biography-heading1, .whing-chun-biography-heading2{
+    font-size: 40px;
+    font-weight: 400;
+    color: rgb(0,0,0);
+    line-height: 60px;
+    text-transform: uppercase;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    word-spacing: 2px;
+    letter-spacing: 1px;
+}
+
+.whing-chun-biography-heading2{
+    margin-bottom: 40px;
+}
+
+.whing-chun-biography-content1, .whing-chun-biography-content2, .whing-chun-biography-content3, .whing-chun-biography-content4{
+    width: 522px;
+    font-size: 18px;
+    font-weight: 300;
+    color: rgb(0,0,0);
+    line-height: 32.4px;
+    position: relative;
+    z-index: 1;
+}
+
+.whing-chun-biography-content1, .whing-chun-biography-content3{
+    margin-bottom: 40px;
+}
+
+.whing-chun-biography-image-box{
+    position: relative;
+    z-index: 0;
+}
+
+.whing-chun-biography-image-box::before{
+    content: "";
+    position: absolute;
+    top: -14.7rem;
+    left: -125px;
+    background-image: linear-gradient(rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.8) 100%), url("./image/2-background.jpg");
+    width: 1351px;
+    height: 765px;
+    background-size: 100% 100%;
+}
+
+.whing-chun-biography-logo-boxes{
+    margin-bottom: 96px;
+}
+
+.whing-chun-biography-logo-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 44px;
+    transform: translateX(-29px);
+    margin-bottom: 81px;
+}
+
+.as-seen-on-box{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 25px;
+}
+.as-seen-on{
+    font-size: 16px;
+    font-weight: 300;
+    color: rgb(0,0,0);
+    line-height: 28.8px;
+}
+
+.ted-logo, .yes-theory-logo, .cnbc1-logo, .cnbc2-logo, .entrepreneur-universty-logo, .siemens-logo, .mulligan-brothers-logo, .audi-logo{
+    filter: grayscale(100%) blur(0px) brightness(100%) sepia(0%) invert(0%) saturate(0%) contrast(100%) hue-rotate(0deg);
+    opacity: 0.5;
+}
+
+.ted-logo{
+    width: 94px;
+    transform: translateX(51px);
+}
+
+.yes-theory-logo, .mulligan-brothers-logo{
+    width: 33px;
+}
+
+.yes-theory-logo{
+    transform: translateX(40px);
+}
+
+.cnbc1-logo{
+    width: 52px;
+    transform: translate(37px, 6px);
+}
+
+.cnbc2-logo{
+    width: 150.719px;
+    transform: translateY(5px);
+}
+
+.entrepreneur-universty-logo{
+    width: 35px;
+}
+
+.siemens-logo{
+    width: 150px;
+}
+
+.mulligan-brothers-logo{
+    transform: translateX(9px);
+}
+
+.audi-logo{
+    width: 50px;
+    transform: translateX(7px);
+}
+
+.whing-chun-biography-content-box3{
+    position: relative;
+    z-index: 1;
+    width: 1024px;
+    height: 208px;
+    padding: 50px;
+    margin: 0 auto;
+    background-color: rgb(255,255,255);
+    border: 1px solid rgb(230, 230, 230);
+    box-shadow: rgba(0, 0, 0, 0.11) 0px 0px 10px 0px;
+    border-radius: 8px;
+}
+
+.whing-chun-biography-content5{
+    font-size: 24px;
+    text-align: center;
+    text-transform: uppercase;
+    line-height: 36px;
+    color: #403A3A;
+}
+
+.whing-chun-heading{
+    width: 100%;
+}
+
+.whing-chun-heading-ul{
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    width: 50%;
+    margin: 0 auto;
+    transform: translate(94px, -40px);
+}
+
+.whing-chun-heading-link > a{
+    text-decoration: none;
+    color: rgb(0,0,0);
+    border-bottom: 1px solid #444444;
+}
+
+.mode-boxes{
+    width: 1118px;
+    height: 95px;
+    border-left: 9px solid rgb(0,0,0);
+    border-bottom: 8px solid rgb(0,0,0);
+    margin: 0 auto;
+}
+
+.mode-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 90px;
+    height: 48px;
+    background: yellow;
+    transform: translate(212px, 31px);
+    clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);
+}
